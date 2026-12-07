@@ -1,0 +1,88 @@
+{
+ "date": "2026-12-07",
+ "declarations": 8181,
+ "with_a_proof_somewhere": 3231,
+ "per_source": {
+  "Left to Solve": {
+   "proved": 1978,
+   "only_here": 1590
+  },
+  "isitsolved": {
+   "proved": 100,
+   "only_here": 1
+  },
+  "Palomar": {
+   "proved": 365,
+   "only_here": 25
+  },
+  "Prove2Me": {
+   "proved": 21,
+   "only_here": 2
+  },
+  "Lean Pool": {
+   "proved": 16,
+   "only_here": 0
+  },
+  "formal_proof link": {
+   "proved": 1385,
+   "only_here": 1137
+  }
+ },
+ "gaps": {
+  "Left to Solve": {
+   "isitsolved": 1898,
+   "Palomar": 1696,
+   "Prove2Me": 1976,
+   "Lean Pool": 1969,
+   "formal_proof link": 1816
+  },
+  "isitsolved": {
+   "Left to Solve": 20,
+   "Palomar": 79,
+   "Prove2Me": 100,
+   "Lean Pool": 100,
+   "formal_proof link": 76
+  },
+  "Palomar": {
+   "Left to Solve": 83,
+   "isitsolved": 344,
+   "Prove2Me": 351,
+   "Lean Pool": 355,
+   "formal_proof link": 197
+  },
+  "Prove2Me": {
+   "Left to Solve": 19,
+   "isitsolved": 21,
+   "Palomar": 7,
+   "Lean Pool": 21,
+   "formal_proof link": 4
+  },
+  "Lean Pool": {
+   "Left to Solve": 7,
+   "isitsolved": 16,
+   "Palomar": 6,
+   "Prove2Me": 16,
+   "formal_proof link": 9
+  },
+  "formal_proof link": {
+   "Left to Solve": 1223,
+   "isitsolved": 1361,
+   "Palomar": 1217,
+   "Prove2Me": 1368,
+   "Lean Pool": 1378
+  }
+ },
+ "left_to_solve_kinds": {
+  "proof": 1836,
+  "disproof": 89,
+  "answer-supplied": 53
+ },
+ "by_count": {
+  "0": 4950,
+  "1": 2755,
+  "2": 322,
+  "3": 150,
+  "4": 4
+ },
+ "lts_commit": "d26d05d11179d384268af045f8a4bf0e25b1d495"
+}

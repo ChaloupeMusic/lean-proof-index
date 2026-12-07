@@ -1,0 +1,94 @@
+# Lean proof index
+
+Where does each [formal-conjectures](https://github.com/google-deepmind/formal-conjectures) statement already have a
+machine-checked Lean proof?
+
+Several platforms now collect Lean proofs of the same research statements, and they do not know about each other.
+This index puts them side by side, one row per declaration, so that nobody spends time re-proving something that is
+already proved elsewhere. No platform is treated as the destination: gaps are counted in every direction.
+
+Snapshot of **2026-12-07**. This is a first version, built from public data only.
+
+## What is in it
+
+`index.csv` has one row per formal-conjectures declaration (8181 rows) and, for each source, a link to
+the proof when one exists. 3231 declarations have a proof in at least one source.
+
+| Source | Declarations with a proof | Found nowhere else |
+|---|---|---|
+| Left to Solve | 1978 | 1590 |
+| isitsolved | 100 | 1 |
+| Palomar | 365 | 25 |
+| Prove2Me | 21 | 2 |
+| Lean Pool | 16 | 0 |
+| formal_proof link | 1385 | 1137 |
+
+Number of sources per declaration: 0 sources: 4950, 1 source: 2755, 2 sources: 322, 3 sources: 150, 4 sources: 4.
+
+### Gaps, in every direction
+
+Each cell counts declarations that have a proof in the row source and none in the column source.
+
+| proved on ↓ / missing from → | Left to Solve | isitsolved | Palomar | Prove2Me | Lean Pool | formal_proof link |
+|---|---|---|---|---|---|---|
+| **Left to Solve** | – | 1898 | 1696 | 1976 | 1969 | 1816 |
+| **isitsolved** | 20 | – | 79 | 100 | 100 | 76 |
+| **Palomar** | 83 | 344 | – | 351 | 355 | 197 |
+| **Prove2Me** | 19 | 21 | 7 | – | 21 | 4 |
+| **Lean Pool** | 7 | 16 | 6 | 16 | – | 9 |
+| **formal_proof link** | 1223 | 1361 | 1217 | 1368 | 1378 | – |
+
+## Columns
+
+| Column | Meaning |
+|---|---|
+| `declaration` | Full Lean name in formal-conjectures. This is the join key. |
+| `fc_category`, `fc_file` | Category attribute and file, read at formal-conjectures commit `9097e2f9` (the commit pinned by Left to Solve and isitsolved). Empty for declarations that only exist on a later `main`. |
+| `n_sources` | Number of sources below that have a proof. |
+| `left_to_solve`, `left_to_solve_url` | Kind of merged file on [Left to Solve](https://github.com/lefttosolve2/open-math-agents) (`proof`, `disproof`, `answer-supplied`) and a permalink at commit `d26d05d111`. |
+| `isitsolved_url` | Accepted submission on [isitsolved](https://isitsolved.com/lean). |
+| `palomar_url` | Entry of the [Palomar registry](https://palomar-registry.org) that lists a theorem with this name. |
+| `prove2me_url` | Theorem with this exact name on [Prove2Me](https://prove2.me/formalpedia), status Proved or Disproved. |
+| `lean_pool_url` | Project file of [Lean Pool](https://github.com/LeanPool/lean-pool) that lists this declaration. |
+| `fc_formal_proof_kind`, `fc_formal_proof_url` | The `@[formal_proof using <kind> at "<url>"]` attribute on formal-conjectures `main`. |
+
+## Read this before relying on a row
+
+- **The key is the declaration name, not the statement.** For Left to Solve and isitsolved the name is exact: both
+  check proofs against the pinned formal-conjectures statement. For Palomar, Prove2Me and Lean Pool, a project can
+  reuse a formal-conjectures name with its own copy of the statement and of the definitions; that copy was not
+  compared here. Check the statement before reusing a proof.
+- **`answer-supplied` is not a solution of the problem.** 53 Left to Solve files prove a statement of the form
+  `answer(sorry)` for an answer chosen by the submitter. 89 files are disproofs of the statement as formalized.
+- **A proof of a statement tagged `research open` does not mean the underlying problem is solved.** It can also mean
+  that the formal statement is weaker than, or different from, the intended problem.
+- **A `formal_proof` link is a declaration made in formal-conjectures.** It was not re-verified here.
+- **Coverage is uneven.** Only declarations that carry a formal-conjectures name are visible. Prove2Me holds over a
+  million proved theorems and appears here for 21 of them; it was queried by exact name on 2026-12-05.
+  isitsolved is read from the `proved_here` list of its public API, which returned 100 entries.
+- Nothing here was compiled again. The index reports what each source publishes.
+
+## Sources
+
+| Source | How it was read | Date |
+|---|---|---|
+| formal-conjectures | declarations at commit `9097e2f9`; `formal_proof` attributes on `main` (`e1528c8`) | 2026-12-06 |
+| Left to Solve | file list of `proofs/` through the GitHub API, file headers | 2026-12-07 |
+| isitsolved | `https://isitsolved.com/api/lean` | 2026-12-07 |
+| Palomar | `https://data.palomar-registry.org/api/v1/results`, all 2,223 entries | 2026-12-07 |
+| Prove2Me | theorem search by exact name | 2026-12-05 |
+| Lean Pool | `LeanPool/projects/*.yaml` at commit `b64a3b6` | 2026-12-06 |
+
+## Planned
+
+- More sources (the Erdős problems database, plby/lean-proofs, openai/math, PrimeNumberTheoremAnd and others).
+- Statement comparison instead of name comparison.
+- Keys beyond formal-conjectures names (Erdős, OEIS, arXiv and MathOverflow identifiers), so that libraries with their
+  own naming become visible.
+- The generation scripts.
+
+Corrections are welcome: open an issue.
+
+## License
+
+The index is released under the Apache License 2.0. Each linked proof remains under the license of its own source.
