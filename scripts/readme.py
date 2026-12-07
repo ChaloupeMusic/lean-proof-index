@@ -77,14 +77,14 @@ Each cell counts declarations that have a proof in the row source and none in th
 
 | Source | How it was read | Date |
 |---|---|---|
-| formal-conjectures | declarations at commit `9097e2f9`; `formal_proof` attributes on `main` (`e1528c8`) | 2026-12-06 |
+| formal-conjectures | declarations at commit `9097e2f9`; `formal_proof` attributes on `main` | {s['date']} |
 | Left to Solve | file list of `proofs/` through the GitHub API, file headers, `reductions/`, `data/settled_elsewhere/` | {s['date']} |
 | isitsolved | `https://isitsolved.com/api/lean` | {s['date']} |
 | Palomar | `https://data.palomar-registry.org/api/v1/results`, all 2,223 entries | {s['date']} |
 | Prove2Me | theorem search by exact name | 2026-12-05 |
-| Lean Pool | `LeanPool/projects/*.yaml` at commit `b64a3b6` | 2026-12-06 |
-| Erdős problems database | `data/problems.yaml` | 2026-12-06 |
-| plby/lean-proofs | `data/sources.yaml` | 2026-12-06 |
+| Lean Pool | `LeanPool/projects/*.yaml` on `main` | {s['date']} |
+| Erdős problems database | `data/problems.yaml` | {s['date']} |
+| plby/lean-proofs | `data/sources.yaml` | {s['date']} |
 
 ## Planned
 
