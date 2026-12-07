@@ -12,18 +12,18 @@ Snapshot of **2026-12-07**, built from public data only.
 ## What is in it
 
 `index.csv` has one row per formal-conjectures declaration (8181 rows) and, for each source, a link to
-the proof when one exists. 3294 declarations have a proof in at least one source.
+the proof when one exists. 3300 declarations have a proof in at least one source.
 
 | Source | Declarations with a proof | Found nowhere else |
 |---|---|---|
-| Left to Solve | 2046 | 1660 |
+| Left to Solve | 2052 | 1665 |
 | isitsolved | 100 | 1 |
 | Palomar | 365 | 24 |
 | Prove2Me | 21 | 2 |
 | Lean Pool | 16 | 0 |
-| formal_proof link | 1385 | 1134 |
+| formal_proof link | 1386 | 1134 |
 
-Number of sources per declaration: 0 sources: 4887, 1 source: 2821, 2 sources: 314, 3 sources: 152, 4 sources: 7.
+Number of sources per declaration: 0 sources: 4881, 1 source: 2826, 2 sources: 315, 3 sources: 152, 4 sources: 7.
 
 ### Gaps, in every direction
 
@@ -31,12 +31,12 @@ Each cell counts declarations that have a proof in the row source and none in th
 
 | proved on ↓ / missing from → | Left to Solve | isitsolved | Palomar | Prove2Me | Lean Pool | formal_proof link |
 |---|---|---|---|---|---|---|
-| **Left to Solve** | – | 1968 | 1762 | 2044 | 2037 | 1880 |
+| **Left to Solve** | – | 1974 | 1768 | 2050 | 2043 | 1885 |
 | **isitsolved** | 22 | – | 72 | 98 | 100 | 73 |
 | **Palomar** | 81 | 337 | – | 351 | 355 | 197 |
 | **Prove2Me** | 19 | 19 | 7 | – | 21 | 4 |
 | **Lean Pool** | 7 | 16 | 6 | 16 | – | 9 |
-| **formal_proof link** | 1219 | 1358 | 1217 | 1368 | 1378 | – |
+| **formal_proof link** | 1219 | 1359 | 1218 | 1369 | 1379 | – |
 
 ## Columns
 
@@ -45,7 +45,7 @@ Each cell counts declarations that have a proof in the row source and none in th
 | `declaration` | Full Lean name in formal-conjectures. This is the join key. |
 | `fc_category`, `fc_file` | Category attribute and file, read at formal-conjectures commit `9097e2f9` (the commit pinned by Left to Solve and isitsolved). Empty for declarations that only exist on a later `main`. |
 | `n_sources` | Number of sources below that have a proof. |
-| `left_to_solve`, `left_to_solve_url` | Kind of result on [Left to Solve](https://github.com/lefttosolve2/open-math-agents) (`proof`, `disproof`, `answer-supplied`, `via-reductions`) and a permalink at commit `fb73c46ba4`. |
+| `left_to_solve`, `left_to_solve_url` | Kind of result on [Left to Solve](https://github.com/lefttosolve2/open-math-agents) (`proof`, `disproof`, `answer-supplied`, `via-reductions`) and a permalink at commit `796401117e`. |
 | `isitsolved_url` | Accepted submission on [isitsolved](https://isitsolved.com/lean). |
 | `palomar_url` | Entry of the [Palomar registry](https://palomar-registry.org) that lists a theorem with this name. |
 | `prove2me_url` | Theorem with this exact name on [Prove2Me](https://prove2.me/formalpedia), status Proved or Disproved. |
@@ -61,9 +61,9 @@ Each cell counts declarations that have a proof in the row source and none in th
   check proofs against the pinned formal-conjectures statement. For Palomar, Prove2Me and Lean Pool, a project can
   reuse a formal-conjectures name with its own copy of the statement and of the definitions; that copy was not
   compared here. Check the statement before reusing a proof.
-- **`answer-supplied` is not a solution of the problem.** 53 Left to Solve files prove a statement of the form
+- **`answer-supplied` is not a solution of the problem.** 54 Left to Solve files prove a statement of the form
   `answer(sorry)` for an answer chosen by the submitter. 89 files are disproofs of the statement as formalized.
-- **`via-reductions`** (68 declarations): there is no single proof file, but a merged reduction of the statement
+- **`via-reductions`** (69 declarations): there is no single proof file, but a merged reduction of the statement
   into lemmas whose proofs are all merged. The link points to the reduction.
 - **A proof of a statement tagged `research open` does not mean the underlying problem is solved.** It can also mean
   that the formal statement is weaker than, or different from, the intended problem.

@@ -1,11 +1,11 @@
 {
  "date": "2026-12-07",
  "declarations": 8181,
- "with_a_proof_somewhere": 3294,
+ "with_a_proof_somewhere": 3300,
  "per_source": {
   "Left to Solve": {
-   "proved": 2046,
-   "only_here": 1660
+   "proved": 2052,
+   "only_here": 1665
   },
   "isitsolved": {
    "proved": 100,
@@ -24,17 +24,17 @@
    "only_here": 0
   },
   "formal_proof link": {
-   "proved": 1385,
+   "proved": 1386,
    "only_here": 1134
   }
  },
  "gaps": {
   "Left to Solve": {
-   "isitsolved": 1968,
-   "Palomar": 1762,
-   "Prove2Me": 2044,
-   "Lean Pool": 2037,
-   "formal_proof link": 1880
+   "isitsolved": 1974,
+   "Palomar": 1768,
+   "Prove2Me": 2050,
+   "Lean Pool": 2043,
+   "formal_proof link": 1885
   },
   "isitsolved": {
    "Left to Solve": 22,
@@ -66,22 +66,22 @@
   },
   "formal_proof link": {
    "Left to Solve": 1219,
-   "isitsolved": 1358,
-   "Palomar": 1217,
-   "Prove2Me": 1368,
-   "Lean Pool": 1378
+   "isitsolved": 1359,
+   "Palomar": 1218,
+   "Prove2Me": 1369,
+   "Lean Pool": 1379
   }
  },
  "left_to_solve_kinds": {
-  "proof": 1836,
-  "via-reductions": 68,
+  "proof": 1840,
+  "via-reductions": 69,
   "disproof": 89,
-  "answer-supplied": 53
+  "answer-supplied": 54
  },
  "by_count": {
-  "0": 4887,
-  "1": 2821,
-  "2": 314,
+  "0": 4881,
+  "1": 2826,
+  "2": 315,
   "3": 152,
   "4": 7
  },
@@ -91,5 +91,5 @@
  "erdos_problems_with_formal_url": 190,
  "erdos_problems_in_plby": 304,
  "erdos_problems_proof_known_here_no_url_in_db": 351,
- "lts_commit": "fb73c46ba49cd6b6946e64340da52034e78b7d34"
+ "lts_commit": "796401117ecdb02887565b8f025326dd2c0b6270"
 }
