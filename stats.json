@@ -87,5 +87,9 @@
  },
  "lts_settled_elsewhere": 111,
  "lts_settled_elsewhere_without_any_proof_link": 57,
+ "erdos_rows": 3346,
+ "erdos_problems_with_formal_url": 190,
+ "erdos_problems_in_plby": 304,
+ "erdos_problems_proof_known_here_no_url_in_db": 351,
  "lts_commit": "fb73c46ba49cd6b6946e64340da52034e78b7d34"
 }

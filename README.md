@@ -52,6 +52,8 @@ Each cell counts declarations that have a proof in the row source and none in th
 | `lean_pool_url` | Project file of [Lean Pool](https://github.com/LeanPool/lean-pool) that lists this declaration. |
 | `fc_formal_proof_kind`, `fc_formal_proof_url` | The `@[formal_proof using <kind> at "<url>"]` attribute on formal-conjectures `main`. |
 | `lts_settled_elsewhere_source` | Source recorded by Left to Solve itself in `data/settled_elsewhere/*.json` when it lists the statement as already settled elsewhere (111 declarations; 57 of them have no proof link in the other columns). Not counted in `n_sources`. |
+| `erdos_number`, `erdos_db_status`, `erdos_db_formal_url` | For declarations of an Erdős problem file: problem number, and the status and formal-proof link recorded in the [Erdős problems database](https://github.com/teorth/erdosproblems) (190 problems have a link there). Not counted in `n_sources`. |
+| `plby_url` | Entry of [plby/lean-proofs](https://github.com/plby/lean-proofs) for the same Erdős problem number (304 problems). Matched by problem number only. Not counted in `n_sources`. |
 
 ## Read this before relying on a row
 
@@ -81,14 +83,20 @@ Each cell counts declarations that have a proof in the row source and none in th
 | Palomar | `https://data.palomar-registry.org/api/v1/results`, all 2,223 entries | 2026-12-07 |
 | Prove2Me | theorem search by exact name | 2026-12-05 |
 | Lean Pool | `LeanPool/projects/*.yaml` at commit `b64a3b6` | 2026-12-06 |
+| Erdős problems database | `data/problems.yaml` | 2026-12-06 |
+| plby/lean-proofs | `data/sources.yaml` | 2026-12-06 |
 
 ## Planned
 
-- More sources (the Erdős problems database, plby/lean-proofs, openai/math, PrimeNumberTheoremAnd and others).
+- More sources (openai/math, PrimeNumberTheoremAnd and others).
 - Statement comparison instead of name comparison.
 - Keys beyond formal-conjectures names (Erdős, OEIS, arXiv and MathOverflow identifiers), so that libraries with their
   own naming become visible.
-- The generation scripts.
+
+## Scripts
+
+`scripts/` holds the scripts that built this snapshot, as they were run (comments are in French). They expect the
+source files in a local `sources/` folder and are published for reference, not as a packaged tool.
 
 Corrections are welcome: open an issue.
 
