@@ -73,6 +73,28 @@ Each cell counts declarations that have a proof in the row source and none in th
   isitsolved is read from the `proved_here` list of its public API, which returned 100 entries.
 - Nothing here was compiled again. The index reports what each source publishes.
 
+## Where the `formal_proof` links point
+
+The `formal_proof` attributes of formal-conjectures link to proofs kept in many repositories. The 15 most linked:
+
+| Repository | Declarations |
+|---|---|
+| `github.com/plby/lean-proofs` | 431 |
+| `github.com/mo271/formal-conjectures` | 85 |
+| `github.com/linrock/math-proofs` | 48 |
+| `github.com/openai/math` | 39 |
+| `github.com/anatoliiohorodnyk/lean-fc-proofs` | 35 |
+| `github.com/VictorLiwentao/lean-oeis-proofs` | 22 |
+| `github.com/Jayyhk/erdos-lean` | 19 |
+| `github.com/google-deepmind/formal-conjectures` | 18 |
+| `github.com/Woett/Lean-files` | 16 |
+| `github.com/epoch-research/LeanOpenProblems-results` | 15 |
+| `github.com/williamjblair/lean-proofs` | 14 |
+| `github.com/KitaKen1/monochromatic-quantum-graphs-lean` | 12 |
+| `github.com/Marti2203/formal-conjectures` | 10 |
+| `github.com/anthropics/zeta-23-lean` | 8 |
+| `github.com/cepadugato/formal-conjectures` | 8 |
+
 ## Sources
 
 | Source | How it was read | Date |

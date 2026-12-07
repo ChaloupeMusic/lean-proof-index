@@ -101,6 +101,7 @@ stats = {"date": JOUR, "declarations": len(rows), "with_a_proof_somewhere": sum(
          "erdos_problems_in_plby": len({r["erdos_number"] for r in rows if r["plby_url"]}),
          "erdos_problems_proof_known_here_no_url_in_db": len({r["erdos_number"] for r in rows if r["erdos_number"]
              and not r["erdos_db_formal_url"] and r["declaration"] == f"Erdos{r['erdos_number']}.erdos_{r['erdos_number']}" and r["n_sources"]}),
+         "formal_proof_link_hosts": dict(Counter("/".join(r["fc_formal_proof_url"].split("/")[2:5]) for r in rows if r["fc_formal_proof_url"]).most_common(25)),
          "lts_commit": LTS_SHA}
 (OUT / "stats.json").write_text(json.dumps(stats, indent=1))
 print(json.dumps(stats, indent=1))

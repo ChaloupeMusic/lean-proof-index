@@ -5,6 +5,7 @@ from pathlib import Path
 O = Path(__file__).resolve().parent / "index-public"
 s = json.loads((O / "stats.json").read_text())
 src = list(s["per_source"])
+hosts = "\n".join(f"| `{h}` | {n} |" for h, n in list(s.get("formal_proof_link_hosts", {}).items())[:15])
 t1 = "\n".join(f"| {a} | {v['proved']} | {v['only_here']} |" for a, v in s["per_source"].items())
 t2 = ("| proved on ↓ / missing from → | " + " | ".join(src) + " |\n|" + "---|" * (len(src) + 1) + "\n"
       + "\n".join(f"| **{a}** | " + " | ".join(str(s["gaps"][a].get(b, "–")) for b in src) + " |" for a in src))
@@ -72,6 +73,14 @@ Each cell counts declarations that have a proof in the row source and none in th
   million proved theorems and appears here for {s['per_source']['Prove2Me']['proved']} of them; it was queried by exact name on 2026-12-05.
   isitsolved is read from the `proved_here` list of its public API, which returned 100 entries.
 - Nothing here was compiled again. The index reports what each source publishes.
+
+## Where the `formal_proof` links point
+
+The `formal_proof` attributes of formal-conjectures link to proofs kept in many repositories. The 15 most linked:
+
+| Repository | Declarations |
+|---|---|
+{hosts}
 
 ## Sources
 
