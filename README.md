@@ -7,23 +7,23 @@ Several platforms now collect Lean proofs of the same research statements. This 
 per declaration, so that nobody spends time re-proving something that is already proved elsewhere. No platform is
 treated as the destination: gaps are counted in every direction.
 
-Snapshot of **2026-12-07**, built from public data only.
+Snapshot of **2026-12-08**, built from public data only.
 
 ## What is in it
 
-`index.csv` has one row per formal-conjectures declaration (8181 rows) and, for each source, a link to
-the proof when one exists. 3300 declarations have a proof in at least one source.
+`index.csv` has one row per formal-conjectures declaration (8185 rows) and, for each source, a link to
+the proof when one exists. 3306 declarations have a proof in at least one source.
 
 | Source | Declarations with a proof | Found nowhere else |
 |---|---|---|
-| Left to Solve | 2052 | 1665 |
+| Left to Solve | 2053 | 1605 |
 | isitsolved | 100 | 1 |
-| Palomar | 365 | 24 |
+| Palomar | 430 | 25 |
 | Prove2Me | 21 | 2 |
 | Lean Pool | 16 | 0 |
-| formal_proof link | 1386 | 1134 |
+| formal_proof link | 1392 | 1138 |
 
-Number of sources per declaration: 0 sources: 4881, 1 source: 2826, 2 sources: 315, 3 sources: 152, 4 sources: 7.
+Number of sources per declaration: 0 sources: 4879, 1 source: 2771, 2 sources: 371, 3 sources: 157, 4 sources: 7.
 
 ### Gaps, in every direction
 
@@ -31,12 +31,12 @@ Each cell counts declarations that have a proof in the row source and none in th
 
 | proved on ↓ / missing from → | Left to Solve | isitsolved | Palomar | Prove2Me | Lean Pool | formal_proof link |
 |---|---|---|---|---|---|---|
-| **Left to Solve** | – | 1974 | 1768 | 2050 | 2043 | 1885 |
-| **isitsolved** | 22 | – | 72 | 98 | 100 | 73 |
-| **Palomar** | 81 | 337 | – | 351 | 355 | 197 |
+| **Left to Solve** | – | 1975 | 1705 | 2051 | 2044 | 1884 |
+| **isitsolved** | 22 | – | 67 | 98 | 100 | 73 |
+| **Palomar** | 82 | 397 | – | 416 | 420 | 262 |
 | **Prove2Me** | 19 | 19 | 7 | – | 21 | 4 |
 | **Lean Pool** | 7 | 16 | 6 | 16 | – | 9 |
-| **formal_proof link** | 1219 | 1359 | 1218 | 1369 | 1379 | – |
+| **formal_proof link** | 1223 | 1365 | 1224 | 1375 | 1385 | – |
 
 ## Columns
 
@@ -45,14 +45,14 @@ Each cell counts declarations that have a proof in the row source and none in th
 | `declaration` | Full Lean name in formal-conjectures. This is the join key. |
 | `fc_category`, `fc_file` | Category attribute and file, read at formal-conjectures commit `9097e2f9` (the commit pinned by Left to Solve and isitsolved). Empty for declarations that only exist on a later `main`. |
 | `n_sources` | Number of sources below that have a proof. |
-| `left_to_solve`, `left_to_solve_url` | Kind of result on [Left to Solve](https://github.com/lefttosolve2/open-math-agents) (`proof`, `disproof`, `answer-supplied`, `via-reductions`) and a permalink at commit `796401117e`. |
+| `left_to_solve`, `left_to_solve_url` | Kind of result on [Left to Solve](https://github.com/lefttosolve2/open-math-agents) (`proof`, `disproof`, `answer-supplied`, `via-reductions`) and a permalink at commit `3c405a6b45`. |
 | `isitsolved_url` | Accepted submission on [isitsolved](https://isitsolved.com/lean). |
 | `palomar_url` | Entry of the [Palomar registry](https://palomar-registry.org) that lists a theorem with this name. |
 | `prove2me_url` | Theorem with this exact name on [Prove2Me](https://prove2.me/formalpedia), status Proved or Disproved. |
 | `lean_pool_url` | Project file of [Lean Pool](https://github.com/LeanPool/lean-pool) that lists this declaration. |
 | `fc_formal_proof_kind`, `fc_formal_proof_url` | The `@[formal_proof using <kind> at "<url>"]` attribute on formal-conjectures `main`. |
 | `lts_settled_elsewhere_source` | Source recorded by Left to Solve itself in `data/settled_elsewhere/*.json` when it lists the statement as already settled elsewhere (111 declarations; 57 of them have no proof link in the other columns). Not counted in `n_sources`. |
-| `erdos_number`, `erdos_db_status`, `erdos_db_formal_url` | For declarations of an Erdős problem file: problem number, and the status and formal-proof link recorded in the [Erdős problems database](https://github.com/teorth/erdosproblems) (190 problems have a link there). Not counted in `n_sources`. |
+| `erdos_number`, `erdos_db_status`, `erdos_db_formal_url` | For declarations of an Erdős problem file: problem number, and the status and formal-proof link recorded in the [Erdős problems database](https://github.com/teorth/erdosproblems) (204 problems have a link there). Not counted in `n_sources`. |
 | `plby_url` | Entry of [plby/lean-proofs](https://github.com/plby/lean-proofs) for the same Erdős problem number (304 problems). Matched by problem number only. Not counted in `n_sources`. |
 
 ## Read this before relying on a row
@@ -63,7 +63,7 @@ Each cell counts declarations that have a proof in the row source and none in th
   compared here. Check the statement before reusing a proof.
 - **`answer-supplied` is not a solution of the problem.** 54 Left to Solve files prove a statement of the form
   `answer(sorry)` for an answer chosen by the submitter. 89 files are disproofs of the statement as formalized.
-- **`via-reductions`** (69 declarations): there is no single proof file, but a merged reduction of the statement
+- **`via-reductions`** (70 declarations): there is no single proof file, but a merged reduction of the statement
   into lemmas whose proofs are all merged. The link points to the reduction.
 - **A proof of a statement tagged `research open` does not mean the underlying problem is solved.** It can also mean
   that the formal statement is weaker than, or different from, the intended problem.
@@ -81,7 +81,7 @@ The `formal_proof` attributes of formal-conjectures link to proofs kept in many 
 |---|---|
 | `github.com/plby/lean-proofs` | 431 |
 | `github.com/mo271/formal-conjectures` | 85 |
-| `github.com/linrock/math-proofs` | 48 |
+| `github.com/linrock/math-proofs` | 47 |
 | `github.com/openai/math` | 39 |
 | `github.com/anatoliiohorodnyk/lean-fc-proofs` | 35 |
 | `github.com/VictorLiwentao/lean-oeis-proofs` | 22 |
@@ -99,14 +99,14 @@ The `formal_proof` attributes of formal-conjectures link to proofs kept in many 
 
 | Source | How it was read | Date |
 |---|---|---|
-| formal-conjectures | declarations at commit `9097e2f9`; `formal_proof` attributes on `main` | 2026-12-07 |
-| Left to Solve | file list of `proofs/` through the GitHub API, file headers, `reductions/`, `data/settled_elsewhere/` | 2026-12-07 |
-| isitsolved | `https://isitsolved.com/api/lean` | 2026-12-07 |
-| Palomar | `https://data.palomar-registry.org/api/v1/results`, all 2,223 entries | 2026-12-07 |
+| formal-conjectures | declarations at commit `9097e2f9`; `formal_proof` attributes on `main` | 2026-12-08 |
+| Left to Solve | file list of `proofs/` through the GitHub API, file headers, `reductions/`, `data/settled_elsewhere/` | 2026-12-08 |
+| isitsolved | `https://isitsolved.com/api/lean` | 2026-12-08 |
+| Palomar | `https://data.palomar-registry.org/api/v1/results`, all 2,223 entries | 2026-12-08 |
 | Prove2Me | theorem search by exact name | 2026-12-05 |
-| Lean Pool | `LeanPool/projects/*.yaml` on `main` | 2026-12-07 |
-| Erdős problems database | `data/problems.yaml` | 2026-12-07 |
-| plby/lean-proofs | `data/sources.yaml` | 2026-12-07 |
+| Lean Pool | `LeanPool/projects/*.yaml` on `main` | 2026-12-08 |
+| Erdős problems database | `data/problems.yaml` | 2026-12-08 |
+| plby/lean-proofs | `data/sources.yaml` | 2026-12-08 |
 
 ## Planned
 
