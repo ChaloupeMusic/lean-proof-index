@@ -27,6 +27,14 @@ R = [
 ("Erdos190.erdos_190", "formal-papers 2604.20588", FP.format(y=2026, a="2604.20588"), "relies on 6 megatheorems (axiomatised results)", "4.36.0", "paper licence per formalization.yaml", "formal-conjectures already links a Palomar entry", ""),
 ("Kourovka 19.25", "pitmonticone/Kourovka", "https://github.com/pitmonticone/Kourovka", "almost identical to the formal-conjectures statement", "", "Apache-2.0", "already proved on Left to Solve", ""),
 ("Kourovka 21.149", "pitmonticone/Kourovka", "https://github.com/pitmonticone/Kourovka", "different Lean statement; formal-conjectures links it anyway", "", "Apache-2.0", "", ""),
+("Erdos61 (all paths P_k)", "google-deepmind/superhuman FutureMath/Erdos-Hajnal", "https://github.com/google-deepmind/superhuman", "formal-conjectures only has the P5 and C5 cases; the general statement is not in ErdosProblems/61.lean as such", "4.27.0", "not read", "60290 lines with a comparator.json; port to 4.33.1 needed", ""),
+("Erdos4.erdos_4", "openai/LongGapsBetweenPrimes", "https://github.com/openai/LongGapsBetweenPrimes", "the repository is said to imply the statement; not compared", "", "not read", "formal-conjectures marks erdos_4 as solved without a formal proof link", ""),
+("Kakeya.kakeya_3d", "project-numina/kakeya-3d", "https://github.com/project-numina/kakeya-3d", "weaker: adds IsCompact S; an equivalence lemma is needed", "4.32.0-rc1", "Apache-2.0 (the dependency M32026/3d-sticky-kakeya declares none)", "413538 lines, no sorry", ""),
+("RamanujanTau.ramanujan_petersson", "AxiomMath/RamanujanPetersson", "https://github.com/AxiomMath/RamanujanPetersson", "not compared: the definition of tau in formal-conjectures is to be checked", "4.36.0", "not read", "proves Deligne's theorem including the case of Delta", ""),
+("Erdos1207.erdos_1207", "tadamcz/erdos1207", "https://github.com/tadamcz/erdos1207", "same text; the auxiliary definitions P and IsIsoscelesFree are not compared", "4.27.0", "not read", "", ""),
+("Sendov.sendov_conjecture", "teorth/sendov", "https://github.com/teorth/sendov", "different form: an equivalence has to be proved", "4.34.0-rc1", "Apache-2.0", "formal-conjectures marks it solved with a sorry", ""),
+("Erdos1051.erdos_1051", "ByteDance-Seed/Seed-Prover SeedProver-1.5/erdos_1051.lean", "https://github.com/ByteDance-Seed/Seed-Prover", "different: real liminf against EReal, N against Z; a special case", "", "Apache-2.0", "2990 lines, no sorry", ""),
+("borwein_sine_series", "AxiomMath/gdm-formal-conjectures (linked from formal-conjectures)", "https://github.com/AxiomMath/gdm-formal-conjectures", "the linked theorem is conditional (borwein_sine_series (hpi : PiIrrBound)); the formal-conjectures statement is unconditional", "", "not read", "the formal_proof link looks wrong", ""),
 ]
 with OUT.open("w", newline="") as f:
     w = csv.writer(f); w.writerow(COLS)
