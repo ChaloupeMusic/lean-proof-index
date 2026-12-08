@@ -1,7 +1,30 @@
 """Écrit index-public/sources.csv : registre des plateformes et dépôts de preuves formelles (recensements du 07 et du 08/12/2026).
 Les faits viennent des pages ouvertes ces jours-là (rapports plateformes.md et plateformes-2/). Le registre est manuel : relire avant d'ajouter."""
-import csv
+import csv, datetime, json, urllib.request
 from pathlib import Path
+JOUR = datetime.date.today().isoformat()
+
+
+def lire(url):
+    with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "lean-proof-index/1.0"}), timeout=40) as r:
+        return json.load(r)
+
+
+def vivant():
+    """Chiffres relus en direct (échec = on garde le texte écrit à la main). Renvoie {nom: (contenu, date)}."""
+    out = {}
+    try:
+        t = lire("https://data.palomar-registry.org/api/v1/results")["totals"]
+        out["Palomar"] = (f"{t['results']} verified results, {t['projects']} projects (API)", JOUR)
+    except Exception:
+        pass
+    try:
+        n = lire("https://google-deepmind.github.io/formal-papers/data/overview.json")["meta"]["paper_count"]
+        out["google-deepmind/formal-papers"] = (f"{n} formalized arXiv papers (site overview), 3579 megatheorems (axiomatised results) as read on 2026-12-08; created 2026-12-04", JOUR)
+    except Exception:
+        pass
+    return out
+
 OUT = Path(__file__).resolve().parent / "index-public" / "sources.csv"
 COLS = ["name", "url", "category", "content_as_read", "lean_or_system", "accepts_submissions", "relation_to_this_index", "checked"]
 R = [
@@ -44,5 +67,12 @@ R = [
 ]
 with OUT.open("w", newline="") as f:
     w = csv.writer(f); w.writerow(COLS)
-    for r in R: w.writerow(list(r) + ["2026-12-08"])
+    live = vivant()
+    for r in R:
+        r = list(r)
+        d = "2026-12-08"
+        if r[0] in live:
+            r[3], d = live[r[0]]
+        w.writerow(r + [d])
+print(len(live), "lignes relues en direct")
 print(len(R), "sources écrites")

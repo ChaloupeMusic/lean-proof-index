@@ -22,5 +22,5 @@ python3 -I frontiere.py | head -2
 python3 -I -c "
 import json
 json.dump([o['id'] for o in json.load(open('frontiere.json')) if o['ouverts']==0], open('sources/zero_lemme.json','w'))"
-python3 -I index.py > /dev/null && python3 -I readme.py && python3 -I base.py | head -4
+python3 -I index.py > /dev/null && python3 -I sources_registre.py && python3 -I externes_registre.py && python3 -I readme.py && python3 -I base.py | head -4
 git -C index-public status --short | head -5

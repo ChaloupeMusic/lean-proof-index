@@ -1,5 +1,5 @@
 name,url,category,content_as_read,lean_or_system,accepts_submissions,relation_to_this_index,checked
-Palomar,https://palomar-registry.org,registry,"2357 verified results, 1779 projects (API, 2026-12-08)","Lean 4, pinned Mathlib per entry",yes (form or agent protocol),indexed (palomar_url),2026-12-08
+Palomar,https://palomar-registry.org,registry,"2358 verified results, 1780 projects (API)","Lean 4, pinned Mathlib per entry",yes (form or agent protocol),indexed (palomar_url),2026-12-08
 Erdős problems database (teorth),https://github.com/teorth/erdosproblems,statement/status database,"1221 problems, links to external Lean proofs",links only,pull request,indexed (erdos_db_*),2026-12-08
 plby/lean-proofs,https://github.com/plby/lean-proofs,proof repository,574 Erdős entries plus 12 others,Lean 4.33.0,not documented,indexed (plby_url),2026-12-08
 openai/math and openai/ten-proofs,https://github.com/openai/math,proof repository,"736 manuscripts, 187 with a formalized main result",Lean 4.34.1 / 4.32.0,no,not indexed yet,2026-12-08
@@ -16,7 +16,7 @@ SorryDB,https://github.com/SorryDB/SorryDB,task list,"1000 tasks (snapshot 2601)
 Lean Reservoir,https://reservoir.lean-lang.org/,package registry,all public Lean packages,Lean 4,automatic,not indexed,2026-12-08
 Archive of Formal Proofs,https://www.isa-afp.org/,library,1064 entries,Isabelle,form,not indexed,2026-12-08
 Lean Pool,https://github.com/LeanPool/lean-pool,registry,project descriptions with declarations,Lean 4,pull request,indexed (lean_pool_url),2026-12-08
-google-deepmind/formal-papers,https://github.com/google-deepmind/formal-papers,paper formalizations,"25024 formalized arXiv papers, 3579 megatheorems (axiomatised results); created 2026-12-04",Lean 4.36.0 + Mathlib + TauCeti + PaperLib,pull request (Google CLA; no AI Co-Authored-By trailers),checked against formal-conjectures: see external_proofs.csv,2026-12-08
+google-deepmind/formal-papers,https://github.com/google-deepmind/formal-papers,paper formalizations,"25024 formalized arXiv papers (site overview), 3579 megatheorems (axiomatised results) as read on 2026-12-08; created 2026-12-04",Lean 4.36.0 + Mathlib + TauCeti + PaperLib,pull request (Google CLA; no AI Co-Authored-By trailers),checked against formal-conjectures: see external_proofs.csv,2026-12-08
 anthropics/formal-math,https://github.com/anthropics/formal-math,proof repository,"6 Lean projects (zeta, 3SUM/APSP, ETH, VP != VNP, lattices, invariant subspace), repository claims, no external evaluation read",Lean 4.33.0-rc2 to 4.34.1,no,not indexed yet,2026-12-08
 Hexagon,https://hexagonmath.org/,research text registry,"2848 texts, 331 declare Lean; API and MCP",text; Lean by link,yes (ORCID account),"not indexed; names Palomar, prove2.me, TauCeti, mathlib as link targets",2026-12-08
 facebookresearch/atlas-lean (ATLAS),https://github.com/facebookresearch/atlas-lean,statement and proof repository,"6261 statement files (417 Erdős), 155 proved Erdős files",Lean 4.36.0,pull request,read and link only: licence forbids training or evaluating models on it,2026-12-08

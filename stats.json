@@ -1,19 +1,19 @@
 {
  "date": "2026-12-08",
  "declarations": 8185,
- "with_a_proof_somewhere": 3306,
+ "with_a_proof_somewhere": 3310,
  "per_source": {
   "Left to Solve": {
-   "proved": 2053,
-   "only_here": 1605
+   "proved": 2058,
+   "only_here": 1592
   },
   "isitsolved": {
    "proved": 100,
    "only_here": 1
   },
   "Palomar": {
-   "proved": 430,
-   "only_here": 25
+   "proved": 438,
+   "only_here": 24
   },
   "Prove2Me": {
    "proved": 21,
@@ -24,31 +24,31 @@
    "only_here": 0
   },
   "formal_proof link": {
-   "proved": 1392,
+   "proved": 1505,
    "only_here": 1138
   }
  },
  "gaps": {
   "Left to Solve": {
-   "isitsolved": 1975,
-   "Palomar": 1705,
-   "Prove2Me": 2051,
-   "Lean Pool": 2044,
-   "formal_proof link": 1884
+   "isitsolved": 1980,
+   "Palomar": 1701,
+   "Prove2Me": 2056,
+   "Lean Pool": 2049,
+   "formal_proof link": 1776
   },
   "isitsolved": {
    "Left to Solve": 22,
-   "Palomar": 67,
+   "Palomar": 64,
    "Prove2Me": 98,
-   "Lean Pool": 100,
-   "formal_proof link": 73
+   "Lean Pool": 99,
+   "formal_proof link": 57
   },
   "Palomar": {
-   "Left to Solve": 82,
-   "isitsolved": 397,
-   "Prove2Me": 416,
-   "Lean Pool": 420,
-   "formal_proof link": 262
+   "Left to Solve": 81,
+   "isitsolved": 402,
+   "Prove2Me": 424,
+   "Lean Pool": 428,
+   "formal_proof link": 167
   },
   "Prove2Me": {
    "Left to Solve": 19,
@@ -59,38 +59,38 @@
   },
   "Lean Pool": {
    "Left to Solve": 7,
-   "isitsolved": 16,
+   "isitsolved": 15,
    "Palomar": 6,
    "Prove2Me": 16,
    "formal_proof link": 9
   },
   "formal_proof link": {
    "Left to Solve": 1223,
-   "isitsolved": 1365,
-   "Palomar": 1224,
-   "Prove2Me": 1375,
-   "Lean Pool": 1385
+   "isitsolved": 1462,
+   "Palomar": 1234,
+   "Prove2Me": 1488,
+   "Lean Pool": 1498
   }
  },
  "left_to_solve_kinds": {
-  "proof": 1840,
+  "proof": 1843,
   "via-reductions": 70,
-  "disproof": 89,
-  "answer-supplied": 54
+  "disproof": 90,
+  "answer-supplied": 55
  },
  "by_count": {
-  "0": 4879,
-  "1": 2771,
-  "2": 371,
-  "3": 157,
-  "4": 7
+  "0": 4875,
+  "1": 2757,
+  "2": 304,
+  "3": 223,
+  "4": 26
  },
  "lts_settled_elsewhere": 111,
- "lts_settled_elsewhere_without_any_proof_link": 57,
+ "lts_settled_elsewhere_without_any_proof_link": 56,
  "erdos_rows": 3346,
  "erdos_problems_with_formal_url": 204,
  "erdos_problems_in_plby": 304,
- "erdos_problems_proof_known_here_no_url_in_db": 337,
+ "erdos_problems_proof_known_here_no_url_in_db": 338,
  "formal_proof_link_hosts": {
   "github.com/plby/lean-proofs": 431,
   "github.com/mo271/formal-conjectures": 85,
@@ -104,19 +104,19 @@
   "github.com/epoch-research/LeanOpenProblems-results": 15,
   "github.com/williamjblair/lean-proofs": 14,
   "github.com/KitaKen1/monochromatic-quantum-graphs-lean": 12,
+  "palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000054": 11,
+  "palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000055": 10,
   "github.com/Marti2203/formal-conjectures": 10,
+  "palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000085": 9,
   "github.com/anthropics/zeta-23-lean": 8,
+  "palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000053": 8,
+  "palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000087": 8,
   "github.com/cepadugato/formal-conjectures": 8,
   "palomar-registry.org/entry.html?id=PALOMAR-2026-11-17-000018": 8,
   "github.com/mzhorvath1/formal-conjectures": 7,
   "palomar-registry.org/entry.html?id=PALOMAR-2026-10-12-000001": 7,
-  "github.com/Kuberwastaken/c5-k4": 7,
-  "github.com/lfsong-google/formal-conjectures": 6,
-  "palomar-registry.org/entry.html?id=PALOMAR-2026-11-28-000021": 6,
-  "github.com/chy4pro/formal-conjectures": 6,
-  "github.com/anshM123/OEIS-A211420": 6,
-  "github.com/YuguangTong/formal-conjectures-proofs": 5,
-  "github.com/rwst/formal-conjectures": 5
+  "palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000051": 7,
+  "github.com/Kuberwastaken/c5-k4": 7
  },
- "lts_commit": "3c405a6b4536324a07fecea363b477b4ee82070a"
+ "lts_commit": "65b2af788351248f7d78d16a63492f0bd7f951b4"
 }

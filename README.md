@@ -12,18 +12,18 @@ Snapshot of **2026-12-08**, built from public data only.
 ## What is in it
 
 `index.csv` has one row per formal-conjectures declaration (8185 rows) and, for each source, a link to
-the proof when one exists. 3306 declarations have a proof in at least one source.
+the proof when one exists. 3310 declarations have a proof in at least one source.
 
 | Source | Declarations with a proof | Found nowhere else |
 |---|---|---|
-| Left to Solve | 2053 | 1605 |
+| Left to Solve | 2058 | 1592 |
 | isitsolved | 100 | 1 |
-| Palomar | 430 | 25 |
+| Palomar | 438 | 24 |
 | Prove2Me | 21 | 2 |
 | Lean Pool | 16 | 0 |
-| formal_proof link | 1392 | 1138 |
+| formal_proof link | 1505 | 1138 |
 
-Number of sources per declaration: 0 sources: 4879, 1 source: 2771, 2 sources: 371, 3 sources: 157, 4 sources: 7.
+Number of sources per declaration: 0 sources: 4875, 1 source: 2757, 2 sources: 304, 3 sources: 223, 4 sources: 26.
 
 ### Gaps, in every direction
 
@@ -31,12 +31,12 @@ Each cell counts declarations that have a proof in the row source and none in th
 
 | proved on ↓ / missing from → | Left to Solve | isitsolved | Palomar | Prove2Me | Lean Pool | formal_proof link |
 |---|---|---|---|---|---|---|
-| **Left to Solve** | – | 1975 | 1705 | 2051 | 2044 | 1884 |
-| **isitsolved** | 22 | – | 67 | 98 | 100 | 73 |
-| **Palomar** | 82 | 397 | – | 416 | 420 | 262 |
+| **Left to Solve** | – | 1980 | 1701 | 2056 | 2049 | 1776 |
+| **isitsolved** | 22 | – | 64 | 98 | 99 | 57 |
+| **Palomar** | 81 | 402 | – | 424 | 428 | 167 |
 | **Prove2Me** | 19 | 19 | 7 | – | 21 | 4 |
-| **Lean Pool** | 7 | 16 | 6 | 16 | – | 9 |
-| **formal_proof link** | 1223 | 1365 | 1224 | 1375 | 1385 | – |
+| **Lean Pool** | 7 | 15 | 6 | 16 | – | 9 |
+| **formal_proof link** | 1223 | 1462 | 1234 | 1488 | 1498 | – |
 
 ## Columns
 
@@ -45,13 +45,13 @@ Each cell counts declarations that have a proof in the row source and none in th
 | `declaration` | Full Lean name in formal-conjectures. This is the join key. |
 | `fc_category`, `fc_file` | Category attribute and file, read at formal-conjectures commit `9097e2f9` (the commit pinned by Left to Solve and isitsolved). Empty for declarations that only exist on a later `main`. |
 | `n_sources` | Number of sources below that have a proof. |
-| `left_to_solve`, `left_to_solve_url` | Kind of result on [Left to Solve](https://github.com/lefttosolve2/open-math-agents) (`proof`, `disproof`, `answer-supplied`, `via-reductions`) and a permalink at commit `3c405a6b45`. |
+| `left_to_solve`, `left_to_solve_url` | Kind of result on [Left to Solve](https://github.com/lefttosolve2/open-math-agents) (`proof`, `disproof`, `answer-supplied`, `via-reductions`) and a permalink at commit `65b2af7883`. |
 | `isitsolved_url` | Accepted submission on [isitsolved](https://isitsolved.com/lean). |
 | `palomar_url` | Entry of the [Palomar registry](https://palomar-registry.org) that lists a theorem with this name. |
 | `prove2me_url` | Theorem with this exact name on [Prove2Me](https://prove2.me/formalpedia), status Proved or Disproved. |
 | `lean_pool_url` | Project file of [Lean Pool](https://github.com/LeanPool/lean-pool) that lists this declaration. |
 | `fc_formal_proof_kind`, `fc_formal_proof_url` | The `@[formal_proof using <kind> at "<url>"]` attribute on formal-conjectures `main`. |
-| `lts_settled_elsewhere_source` | Source recorded by Left to Solve itself in `data/settled_elsewhere/*.json` when it lists the statement as already settled elsewhere (111 declarations; 57 of them have no proof link in the other columns). Not counted in `n_sources`. |
+| `lts_settled_elsewhere_source` | Source recorded by Left to Solve itself in `data/settled_elsewhere/*.json` when it lists the statement as already settled elsewhere (111 declarations; 56 of them have no proof link in the other columns). Not counted in `n_sources`. |
 | `erdos_number`, `erdos_db_status`, `erdos_db_formal_url` | For declarations of an Erdős problem file: problem number, and the status and formal-proof link recorded in the [Erdős problems database](https://github.com/teorth/erdosproblems) (204 problems have a link there). Not counted in `n_sources`. |
 | `plby_url` | Entry of [plby/lean-proofs](https://github.com/plby/lean-proofs) for the same Erdős problem number (304 problems). Matched by problem number only. Not counted in `n_sources`. |
 
@@ -61,8 +61,8 @@ Each cell counts declarations that have a proof in the row source and none in th
   check proofs against the pinned formal-conjectures statement. For Palomar, Prove2Me and Lean Pool, a project can
   reuse a formal-conjectures name with its own copy of the statement and of the definitions; that copy was not
   compared here. Check the statement before reusing a proof.
-- **`answer-supplied` is not a solution of the problem.** 54 Left to Solve files prove a statement of the form
-  `answer(sorry)` for an answer chosen by the submitter. 89 files are disproofs of the statement as formalized.
+- **`answer-supplied` is not a solution of the problem.** 55 Left to Solve files prove a statement of the form
+  `answer(sorry)` for an answer chosen by the submitter. 90 files are disproofs of the statement as formalized.
 - **`via-reductions`** (70 declarations): there is no single proof file, but a merged reduction of the statement
   into lemmas whose proofs are all merged. The link points to the reduction.
 - **A proof of a statement tagged `research open` does not mean the underlying problem is solved.** It can also mean
@@ -91,9 +91,9 @@ The `formal_proof` attributes of formal-conjectures link to proofs kept in many 
 | `github.com/epoch-research/LeanOpenProblems-results` | 15 |
 | `github.com/williamjblair/lean-proofs` | 14 |
 | `github.com/KitaKen1/monochromatic-quantum-graphs-lean` | 12 |
+| `palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000054` | 11 |
+| `palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000055` | 10 |
 | `github.com/Marti2203/formal-conjectures` | 10 |
-| `github.com/anthropics/zeta-23-lean` | 8 |
-| `github.com/cepadugato/formal-conjectures` | 8 |
 
 ## Sources
 
