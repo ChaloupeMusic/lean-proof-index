@@ -108,6 +108,13 @@ The `formal_proof` attributes of formal-conjectures link to proofs kept in many 
 | Erdős problems database | `data/problems.yaml` | 2026-12-08 |
 | plby/lean-proofs | `data/sources.yaml` | 2026-12-08 |
 
+## Other sources and external proofs
+
+Two hand-maintained files sit next to `index.csv`. They are read, not computed, and they are not part of the counts above.
+
+- `sources.csv` lists 35 platforms, repositories, benchmarks and statement databases found in two surveys (2026-12-07 and 2026-12-08), with what each holds as read on its own pages, the Lean version, whether it takes submissions, and its relation to this index. Several are not indexed yet.
+- `external_proofs.csv` lists Lean proofs found outside the indexed sources and how their statement compares with the formal-conjectures one (identical, equivalent, different, or not a proof of it). Nothing in it was compiled again here. Check the statement and the licence before reusing a file.
+
 ## Planned
 
 - More sources (openai/math, PrimeNumberTheoremAnd and others).
